@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1117">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<title>Recuperar contraseña · Global Chat</title>
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+<main class="auth-card">
+  <a class="brand" href="login.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Global Chat</span></a>
+  <h1>Recupera tu contraseña</h1>
+  <p class="sub">Te enviaremos un enlace de un solo uso que vence en 30 minutos.</p>
+  <form id="forgotForm" novalidate>
+    <label>Correo electrónico
+      <input type="email" name="email" autocomplete="email" required>
+    </label>
+    <p class="form-error" role="alert" hidden></p>
+    <p class="form-success" role="status" hidden></p>
+    <button class="btn-primary" type="submit">Enviar enlace</button>
+  </form>
+  <div class="auth-links"><a href="login.html">Volver a iniciar sesión</a></div>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* Portátiles pequeños y tablets */
+@media (max-width: 1100px) {
+  :root { --side: 340px; }
+  .bubble { max-width: 80%; }
+}
+
+/* Teléfonos y tablets en vertical: una sola columna */
+@media (max-width: 820px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { border-right: 0; }
+  .chat { position: fixed; inset: 0; z-index: 25; transform: translateX(100%); transition: transform .24s ease-out; visibility: hidden; }
+  body.chat-open .chat { transform: none; visibility: visible; }
+  .back-btn { display: inline-grid; }
+  .chat-header { padding-left: 4px; }
+  .messages { padding: 10px 10px 14px; }
+  .bubble { max-width: 86%; }
+  .composer { padding: 8px 8px; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  .composer-hint { display: none; }
+  .drawer { width: 100%; }
+  .jump-btn { bottom: 90px; right: 14px; }
+  .menu { min-width: 240px; }
+}
+
+/* En pantallas táctiles las acciones de cada mensaje siempre están visibles */
+@media (hover: none) {
+  .msg-actions { opacity: .75; }
+  .msg-actions button { width: 34px; height: 34px; }
+}
+
+@media (max-width: 380px) {
+  .me-text small { display: none; }
+  .side-header { padding-left: 8px; }
+}

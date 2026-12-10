@@ -1,0 +1,50 @@
+:root {
+  --bg: #070d12; --panel: #0e171e; --panel-2: #142029; --line: #1f2e39;
+  --text: #e6eef2; --muted: #8698a4; --accent: #2ee59d; --accent-deep: #0f9e6b; --accent-ink: #03140c;
+  --danger: #ff6b78; --radius: 12px;
+  --font: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body.auth-page {
+  font-family: var(--font); color: var(--text); background: var(--bg);
+  background-image: radial-gradient(1000px 500px at 85% -10%, rgba(46,229,157,.10), transparent 60%),
+                    radial-gradient(700px 400px at -10% 110%, rgba(40,110,160,.12), transparent 60%);
+  display: grid; place-items: center; min-height: 100dvh;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+}
+.auth-card {
+  width: 100%; max-width: 420px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 18px; padding: 32px 28px; box-shadow: 0 30px 80px -40px rgba(0,0,0,.8);
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: -.02em; font-size: 1.1rem; }
+h1 { font-size: 1.6rem; line-height: 1.2; letter-spacing: -.025em; margin: 28px 0 6px; font-weight: 800; }
+.sub { color: var(--muted); margin: 0 0 24px; line-height: 1.5; }
+form { display: grid; gap: 16px; }
+label { display: grid; gap: 7px; font-size: .88rem; font-weight: 600; color: #c4d2da; }
+input {
+  font: inherit; font-weight: 500; color: var(--text); background: var(--panel-2);
+  border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; width: 100%;
+  transition: border-color .15s, box-shadow .15s;
+}
+input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(46,229,157,.18); }
+input.invalid { border-color: var(--danger); }
+.input-prefix { display: flex; align-items: center; background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; }
+.input-prefix:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(46,229,157,.18); }
+.input-prefix > span { padding-left: 14px; color: var(--muted); }
+.input-prefix input { border: 0; background: transparent; box-shadow: none; padding-left: 4px; }
+.hint { color: var(--muted); font-weight: 500; font-size: .78rem; }
+.btn-primary {
+  font: inherit; font-weight: 700; border: 0; border-radius: 10px; padding: 13px 18px; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); transition: filter .15s, transform .1s;
+}
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-primary:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.form-error { margin: 0; color: var(--danger); font-size: .88rem; font-weight: 600; }
+.form-success { margin: 0; color: var(--accent); font-size: .9rem; font-weight: 600; line-height: 1.5; }
+.auth-links { margin-top: 22px; display: grid; gap: 10px; font-size: .9rem; color: var(--muted); text-align: center; }
+.auth-links a { color: var(--accent); text-decoration: none; font-weight: 700; }
+.auth-links a:hover { text-decoration: underline; }
+@media (max-width: 480px) { .auth-card { padding: 26px 20px; border-radius: 16px; } }

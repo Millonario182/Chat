@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1117">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<title>Crear cuenta · Global Chat</title>
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+<main class="auth-card">
+  <a class="brand" href="login.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Global Chat</span></a>
+  <h1>Crea tu cuenta</h1>
+  <p class="sub">Con tu nombre de usuario cualquiera podrá encontrarte.</p>
+  <form id="registerForm" novalidate>
+    <label>Nombre para mostrar
+      <input name="displayName" maxlength="40" autocomplete="name" required>
+    </label>
+    <label>Nombre de usuario
+      <span class="input-prefix"><span>@</span><input name="username" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required></span>
+      <small class="hint">3 a 20 caracteres: minúsculas, números, punto o guion bajo.</small>
+    </label>
+    <label>Correo electrónico
+      <input type="email" name="email" maxlength="120" autocomplete="email" required>
+    </label>
+    <label>Contraseña
+      <input type="password" name="password" maxlength="72" autocomplete="new-password" required>
+      <small class="hint">Mínimo 8 caracteres, con letras y números.</small>
+    </label>
+    <label>Confirmar contraseña
+      <input type="password" name="confirm" maxlength="72" autocomplete="new-password" required>
+    </label>
+    <p class="form-error" role="alert" hidden></p>
+    <button class="btn-primary" type="submit">Crear cuenta</button>
+  </form>
+  <div class="auth-links"><span>¿Ya tienes cuenta? <a href="login.html">Iniciar sesión</a></span></div>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
